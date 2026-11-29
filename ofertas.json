@@ -1,5 +1,16 @@
 [
   {
+    "asin": "B08DD7DCYJ",
+    "titulo": "PUMA Boxer Boxer para homem (embalagem de 5), M",
+    "preco": "29,45 €",
+    "preco_anterior": "45,65 €",
+    "desconto": 35,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08DD7DCYJ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08DD7DCYJ_quadrada.jpg",
+    "publicado_em": "2026-11-29T17:10:02.285148+00:00"
+  },
+  {
     "asin": "B08PZ7PXBH",
     "titulo": "Samsonite Airea - Bagagem de Mão, Azul (Dark Blue), Mala | Azul escuro, mala macia expansível, 55H x 35W x 22D cm, 38/43,5 l, 2,1 kg, com cadeado TSA e rodas duplas embutidas",
     "preco": "112,83 €",
@@ -647,16 +658,5 @@
     "link": "https://www.amazon.es/dp/B0DQBPTSJ9?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DQBPTSJ9_quadrada.jpg",
     "publicado_em": "2026-11-26T14:26:30.968052+00:00"
-  },
-  {
-    "asin": "B0FD3ZYM2P",
-    "titulo": "Clementoni Ideia, Laboratório de canetas Disney Princess, kit criativo com 8 peças e 50+ acessórios, 6 anos, desenvolvimento criativo e artesanato, 41,8 x 7,7 x 29 cm, 18202",
-    "preco": "34,24 €",
-    "preco_anterior": "45,73 €",
-    "desconto": 25,
-    "categoria": "Escritório",
-    "link": "https://www.amazon.es/dp/B0FD3ZYM2P?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FD3ZYM2P_quadrada.jpg",
-    "publicado_em": "2026-11-26T14:17:32.034691+00:00"
   }
 ]
