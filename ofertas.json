@@ -1,5 +1,16 @@
 [
   {
+    "asin": "B01NBLXF3Y",
+    "titulo": "NaturaleBio Matcha Cerimonial em pó Bio Uji Japão Umami | Matcha Uji de primeira colheita moído em pedra para chá tradicional, matcha latte e iced matcha.",
+    "preco": "14,86 €",
+    "preco_anterior": "19,00 €",
+    "desconto": 22,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B01NBLXF3Y?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01NBLXF3Y_quadrada.jpg",
+    "publicado_em": "2026-12-02T14:14:47.382244+00:00"
+  },
+  {
     "asin": "B0BWFM6PBN",
     "titulo": "Philips Avent Biberão Natural Response: 2 biberões de 125 ml com sistema AirFree, sem BPA, para recém-nascidos a partir de 0 meses (modelo SCY670/02)",
     "preco": "13,21 €",
@@ -647,16 +658,5 @@
     "link": "https://www.amazon.es/dp/B08PZ7PXBH?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08PZ7PXBH_quadrada.jpg",
     "publicado_em": "2026-11-28T20:37:29.406480+00:00"
-  },
-  {
-    "asin": "B06XXBR8V3",
-    "titulo": "Carissima Brincos dourados de mulher com ouro 18 K (750) e zircónia, Ouro, Zircónia",
-    "preco": "108,26 €",
-    "preco_anterior": "144,35 €",
-    "desconto": 25,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B06XXBR8V3?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B06XXBR8V3_quadrada.jpg",
-    "publicado_em": "2026-11-28T20:33:31.615375+00:00"
   }
 ]
