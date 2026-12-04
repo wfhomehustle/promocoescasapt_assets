@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B09DL9K1HH",
+    "titulo": "NaturaleBio erva de cevada em pó bio superalimento verde 200 g | Pó de folhas jovens de cevada, fonte de fibra, cultivada na Europa, para smoothies, sumos e bebidas verdes.",
+    "preco": "8,93 €",
+    "preco_anterior": "12,29 €",
+    "desconto": 27,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B09DL9K1HH?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09DL9K1HH_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
+    "asin": "B0HFCBKXKQ",
+    "titulo": "Senvenski B001 Gelatina Jelly Vernizes semipermanentes para unhas, 15 ml, naturais e translúcidos, conjunto de cores Starter Kit UV LED, Nail Art manicure, vernizes de gel de unhas (branco leitoso",
+    "preco": "6,72 €",
+    "preco_anterior": "9,14 €",
+    "desconto": 26,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B0HFCBKXKQ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HFCBKXKQ_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
+    "asin": "B0CP488L58",
+    "titulo": "QUNREDA Carro telescópico RC Stunt Car 4WD 2,4 GHz, 360° voltas, luzes LED, baterias modulares USB-C, brinquedos para crianças 6-12 anos, presente de aniversário (roxo)",
+    "preco": "21,29 €",
+    "preco_anterior": "30,49 €",
+    "desconto": 30,
+    "categoria": "Brinquedos",
+    "link": "https://www.amazon.es/dp/B0CP488L58?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CP488L58_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
+    "asin": "B0D7355SQF",
+    "titulo": "MONIX Amalfi | Conjunto de 24 peças de talheres com faca costeleta | Aço inoxidável 18/0, acabamento polido, adequado para máquina de lavar louça",
+    "preco": "20,93 €",
+    "preco_anterior": "31,81 €",
+    "desconto": 34,
+    "categoria": "Eletrodomésticos",
+    "link": "https://www.amazon.es/dp/B0D7355SQF?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0D7355SQF_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
+    "asin": "B0HBQ8SZCN",
+    "titulo": "Sendowtek Insulina frigorífico de viagem elétrica recarregável, 2 a 8 °C | Estojo elétrico para medicamentos. Tela de temperatura. Pacote de gel incluído. Carregamento por USB. Ideal para diabéticos.",
+    "preco": "77,43 €",
+    "preco_anterior": "100,63 €",
+    "desconto": 23,
+    "categoria": "Eletrodomésticos",
+    "link": "https://www.amazon.es/dp/B0HBQ8SZCN?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HBQ8SZCN_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
+    "asin": "B09MJNF82F",
+    "titulo": "One For All - Antena de TV exterior - Recebe TDT numa faixa de 50 km - Antena Full HDTV digital - inclui cabo coaxial de alto desempenho - VHF/UHF - filtro 3G/4G/5G - SV9455",
+    "preco": "55,40 €",
+    "preco_anterior": "73,01 €",
+    "desconto": 24,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B09MJNF82F?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09MJNF82F_quadrada.jpg",
+    "publicado_em": "2026-12-04T08:08:46.229233+00:00"
+  },
+  {
     "asin": "B0FHH7H75Y",
     "titulo": "GD GOOD.designs Tornozeleiras para mulher, tornozeleira de várias camadas, em aço inoxidável em ouro de 18 K, ouro rosa ou branco, resistente à água e ajustável (22-27 cm), Aço inoxidável",
     "preco": "13,11 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0FDFK46WQ?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FDFK46WQ_quadrada.jpg",
     "publicado_em": "2026-12-02T08:21:11.839431+00:00"
-  },
-  {
-    "asin": "B0GY41KDZG",
-    "titulo": "deleyCON Conjunto de cabo USB C de 60 W [4er Pack, 2 x 0,5 m + 2 x 2 m] PD 3,0 USB-C a C carregamento rápido para iPhone 17 16 Pro Max Air Galaxy S26 S25 A56 A17 A26 iPad MacBook Xiaomi Switch PS5",
-    "preco": "9,82 €",
-    "preco_anterior": "12,68 €",
-    "desconto": 23,
-    "categoria": "Smartphones",
-    "link": "https://www.amazon.es/dp/B0GY41KDZG?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0GY41KDZG_quadrada.jpg",
-    "publicado_em": "2026-12-02T08:15:51.315104+00:00"
-  },
-  {
-    "asin": "B0C81FL5HS",
-    "titulo": "Medi Partners Lençol de Baixo para Berço 60x120 Conjunto de 3 - 100% Algodão Lençóis de Algodão para Bebê Roupa de Cama para Bebês Dormir Lençol Ajustado Protetor (Safari-Branco-Cinza)",
-    "preco": "17,43 €",
-    "preco_anterior": "37,60 €",
-    "desconto": 54,
-    "categoria": "Bebé",
-    "link": "https://www.amazon.es/dp/B0C81FL5HS?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0C81FL5HS_quadrada.jpg",
-    "publicado_em": "2026-12-02T08:06:09.630378+00:00"
-  },
-  {
-    "asin": "B0C3DBQ8DJ",
-    "titulo": "GOOD.designs ® Pulseira de pérolas de olho de tigre - pedras naturais, pulseira energética de pedra semipreciosa pérolas de tigre, Tamanho único, Aço inoxidável, Não é uma pedra preciosa",
-    "preco": "11,49 €",
-    "preco_anterior": "15,14 €",
-    "desconto": 24,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0C3DBQ8DJ?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0C3DBQ8DJ_quadrada.jpg",
-    "publicado_em": "2026-12-01T20:28:28.993092+00:00"
-  },
-  {
-    "asin": "B0779C4S9Y",
-    "titulo": "GD GOOD.designs Pulseira com letra - pulseira de contas para casais I pulseiras de pares de ónix com gravação I pulseira de contas personalizada preta, 16 cm, Pedra, Ónix",
-    "preco": "8,63 €",
-    "preco_anterior": "11,99 €",
-    "desconto": 28,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0779C4S9Y?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0779C4S9Y_quadrada.jpg",
-    "publicado_em": "2026-12-01T20:25:08.684874+00:00"
-  },
-  {
-    "asin": "B0H267YC95",
-    "titulo": "Leversic T-shirt de manga comprida para mulher, decote em V, Henley casual, 539 - branco | Solapa de botones con cuello en V, capa base de ajuste regular, suave y transpirable, blusa informal de color liso para otoño",
-    "preco": "7,71 €",
-    "preco_anterior": "20,32 €",
-    "desconto": 62,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0H267YC95?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H267YC95_quadrada.jpg",
-    "publicado_em": "2026-12-01T20:22:19.273757+00:00"
-  },
-  {
-    "asin": "B0GGL3D9N2",
-    "titulo": "Amazon Basics Pantalones de Trabajo Híbridos de Corte Holgado Hombre, Negro, 42W / 30L",
-    "preco": "29,57 €",
-    "preco_anterior": "38,80 €",
-    "desconto": 24,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0GGL3D9N2?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0GGL3D9N2_quadrada.jpg",
-    "publicado_em": "2026-12-01T20:17:27.788977+00:00"
   }
 ]
