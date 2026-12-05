@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B0F7M3Y17W",
+    "titulo": "Fairy Platinum Comprimidos máquina de lavar louça, limão, 170 cápsulas | Poderoso em desafios difíceis, limpe os filtros com gordura, pratos brilhantes",
+    "preco": "26,99 €",
+    "preco_anterior": "43,10 €",
+    "desconto": 37,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B0F7M3Y17W?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F7M3Y17W_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
+    "asin": "B0GC6RWXGQ",
+    "titulo": "Lekespring Mochila de bagagem de mão, Bege, Casual",
+    "preco": "24,99 €",
+    "preco_anterior": "33,99 €",
+    "desconto": 26,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0GC6RWXGQ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0GC6RWXGQ_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
+    "asin": "B07W6HCFYX",
+    "titulo": "Logitech M240 Silencioso rato Bluetooth, sem fios, compacto | Portátil, rastreamento suave, bateria de 18 meses, Windows, macOS, ChromeOS, compatível com PC, Mac, laptops",
+    "preco": "11,95 €",
+    "preco_anterior": "22,99 €",
+    "desconto": 48,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B07W6HCFYX?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07W6HCFYX_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
+    "asin": "B092J6Q6B5",
+    "titulo": "Hahaland Livros Bebê Brinquedos Bebês 0-3 6-12 Meses 2PCS Livros de Tecido Macios para Bebês Recém-Nascido Crianças Educativo Brinquedos Crianças 1 ano, Animais Livro Sensorial Suave de Atividades",
+    "preco": "17,59 €",
+    "preco_anterior": "22,99 €",
+    "desconto": 23,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B092J6Q6B5?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B092J6Q6B5_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
+    "asin": "B0DFMNQ9R9",
+    "titulo": "Eucerin Hyaluron-Filler + Longevity Epigenetic Sérum | Sérum facial antienvelhecimento, reverte visivelmente 10 sinais de envelhecimento*, reduz as rugas e reafirma a pele",
+    "preco": "32,63 €",
+    "preco_anterior": "52,90 €",
+    "desconto": 38,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B0DFMNQ9R9?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DFMNQ9R9_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
+    "asin": "B01M9KA152",
+    "titulo": "Levi's 511 Slim Fit Black Stone - 511 Slim Fit Stretch-descontinuado para homem, Nightshine, 34 W/32 L",
+    "preco": "35,49 €",
+    "preco_anterior": "62,30 €",
+    "desconto": 43,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B01M9KA152?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01M9KA152_quadrada.jpg",
+    "publicado_em": "2026-12-05T17:11:33.746487+00:00"
+  },
+  {
     "asin": "B0FJ1ZGZD5",
     "titulo": "Bonala 72 Favoritos de cores acrílicos, marcadores de cores para pintar em pedra, cerâmica, madeira, tecido, tecido, vidro e metal, permanentes, base de água, secagem rápida (72 cores)",
     "preco": "30,68 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0FKH4YJ4G?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FKH4YJ4G_quadrada.jpg",
     "publicado_em": "2026-12-03T20:10:13.530526+00:00"
-  },
-  {
-    "asin": "B0HDRZZGVJ",
-    "titulo": "Drone GPS com câmara 4K, ecrã FPV de 11.4 cm, retorno automático, função Segue-me, motor sem escovas, quadcopter dobrável para adultos, crianças e iniciantes, controlo por gestos, 22 min de voo",
-    "preco": "115,88 €",
-    "preco_anterior": "243,96 €",
-    "desconto": 53,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0HDRZZGVJ?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HDRZZGVJ_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:19:00.447766+00:00"
-  },
-  {
-    "asin": "B0BZ569P7T",
-    "titulo": "Old Spice Night Panther desodorizante em barra para homem, 4 x 50 ml | Frescura por 24 horas, fragrância duradoura, proteção contra o mau odor, sem alumínio, invisível em roupa branca e preta",
-    "preco": "11,17 €",
-    "preco_anterior": "14,50 €",
-    "desconto": 23,
-    "categoria": "Beleza",
-    "link": "https://www.amazon.es/dp/B0BZ569P7T?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BZ569P7T_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:15:22.611149+00:00"
-  },
-  {
-    "asin": "B0FH6SH7F3",
-    "titulo": "Magneverse Blocos de Construção Magnéticos 200 Peças - Set Aventura na Floresta Magnetic Blocks - Brinquedo Montessori para Crianças 3+ Anos - Construções Magnéticas Presente para Meninos e Meninas",
-    "preco": "33,52 €",
-    "preco_anterior": "43,70 €",
-    "desconto": 23,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B0FH6SH7F3?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FH6SH7F3_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:13:37.224486+00:00"
-  },
-  {
-    "asin": "B0B18V9KNR",
-    "titulo": "Teabloom Chás florescentes - 12 chás num belo recipiente de presente",
-    "preco": "18,29 €",
-    "preco_anterior": "27,90 €",
-    "desconto": 34,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B0B18V9KNR?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0B18V9KNR_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:11:52.514314+00:00"
-  },
-  {
-    "asin": "B0FWRM1YK6",
-    "titulo": "SERVOMASTER Bomba de ar elétrica com bateria, 150 psi, 12 V CC, bomba de ar para bicicleta com LED para carro, moto, bicicleta | Inflador Electrico con Función de Parada Automática, Pantalla Digital y Luz LED, para Coches, Motos, Bicicletas y Pelotas",
-    "preco": "22,20 €",
-    "preco_anterior": "38,62 €",
-    "desconto": 43,
-    "categoria": "Desporto",
-    "link": "https://www.amazon.es/dp/B0FWRM1YK6?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FWRM1YK6_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:10:08.307629+00:00"
-  },
-  {
-    "asin": "B0BHGNZ5JS",
-    "titulo": "Need for Speed Unbound PCWin | Codigo de descarga inmediato EA App - Origin | Videojuegos | Castellano",
-    "preco": "14,94 €",
-    "preco_anterior": "71,14 €",
-    "desconto": 79,
-    "categoria": "Videojogos",
-    "link": "https://www.amazon.es/dp/B0BHGNZ5JS?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BHGNZ5JS_quadrada.jpg",
-    "publicado_em": "2026-12-03T17:04:42.526833+00:00"
   }
 ]
