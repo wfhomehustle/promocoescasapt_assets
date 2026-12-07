@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B0DNF9859X",
+    "titulo": "Amazon Basics Notas adesivas de tamanho padrão, 5 blocos, blocos de notas autocolantes, 100 folhas por bloco, amarelas, 7,6 cm x 7,6 cm",
+    "preco": "4,36 €",
+    "preco_anterior": "5,81 €",
+    "desconto": 25,
+    "categoria": "Escritório",
+    "link": "https://www.amazon.es/dp/B0DNF9859X?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DNF9859X_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
+    "asin": "B0BX49FQF8",
+    "titulo": "Philips 600i Purificador de ar HEPA, 44 m2, ultra silencioso 19dB*, branco | CADR 170 m3/h, filtro 99,97%, 44 m2, ideal para alérgicos, eficiência energética, controle por app Air (AC0650/10)",
+    "preco": "63,56 €",
+    "preco_anterior": "99,99 €",
+    "desconto": 36,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B0BX49FQF8?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BX49FQF8_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
+    "asin": "B0DL59ZSBB",
+    "titulo": "UGREEN Cabo DisplayPort 2.1 16K 60Hz 8K 120Hz 4K 240Hz 2K 360Hz HDR 2M | HDCP 80 Gbps Cabo DP capa de alumínio nylon entraçado compatível com PC monitor TV telas de jogo",
+    "preco": "10,73 €",
+    "preco_anterior": "16,99 €",
+    "desconto": 37,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B0DL59ZSBB?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DL59ZSBB_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
+    "asin": "B0BQ28BZGC",
+    "titulo": "Vicloon Aspiradores Nasais, 6 Peças Irrigador Nasal para Reém-Nascido Policromático, Kit de Enxaguamento Nasal de 10 ml, Limpador de Enxaguamento Nasal, Irrigador Nasal Reutilizável para Bebês",
+    "preco": "6,15 €",
+    "preco_anterior": "9,99 €",
+    "desconto": 38,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B0BQ28BZGC?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BQ28BZGC_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
+    "asin": "B0D197WBS3",
+    "titulo": "adidas Essentials Feelcozy Fleece Sweatshirt, preto/branco, L",
+    "preco": "22,99 €",
+    "preco_anterior": "40,00 €",
+    "desconto": 43,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0D197WBS3?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0D197WBS3_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
+    "asin": "B0HSQP4K5Y",
+    "titulo": "Auriculares sem fios Bluetooth 5.4 HiFi Estéreo, 60H Auscultadores | Auriculares sem fios com cancelamento de ruído ENC, ecrã LED/IP7 impermeável, carregamento rápido Tipo-C/para iOS/Android",
+    "preco": "23,99 €",
+    "preco_anterior": "89,99 €",
+    "desconto": 73,
+    "categoria": "Áudio",
+    "link": "https://www.amazon.es/dp/B0HSQP4K5Y?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HSQP4K5Y_quadrada.jpg",
+    "publicado_em": "2026-12-07T11:24:43.900300+00:00"
+  },
+  {
     "asin": "B07NGG8GTN",
     "titulo": "BRA Dupla Premiere | Frigideira dupla para tortilha de batatas 24 cm | Alumínio fundido, camada tripla antiaderente, 100% , para todos os tipos de cozinhas",
     "preco": "37,79 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0HMHT5SCZ?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HMHT5SCZ_quadrada.jpg",
     "publicado_em": "2026-12-05T11:17:15.957606+00:00"
-  },
-  {
-    "asin": "B0HKGN59G8",
-    "titulo": "BSTOEM Adaptador CarPlay sem fios 2 em 1 para iPhone/ Android Auto | Compatível com iPhone 6+ e iOS 10+ e Android 11+, Tipo-C/USB A, Plug & Play, converta com fios para Apple",
-    "preco": "28,39 €",
-    "preco_anterior": "39,99 €",
-    "desconto": 29,
-    "categoria": "Smartphones",
-    "link": "https://www.amazon.es/dp/B0HKGN59G8?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HKGN59G8_quadrada.jpg",
-    "publicado_em": "2026-12-05T11:17:15.957606+00:00"
-  },
-  {
-    "asin": "B08QHSV9QW",
-    "titulo": "CARIOCA Baby Do - Plastilina para bebês e crianças + 1 ano, 8 frascos de 75 | 8 frascos de 75 g de massa de modelar para bebês a partir de 12 meses, 8 cores que secam ao ar e se misturam. Contém trigo",
-    "preco": "7,89 €",
-    "preco_anterior": "11,29 €",
-    "desconto": 30,
-    "categoria": "Bebé",
-    "link": "https://www.amazon.es/dp/B08QHSV9QW?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08QHSV9QW_quadrada.jpg",
-    "publicado_em": "2026-12-05T11:17:15.957606+00:00"
-  },
-  {
-    "asin": "B09N6QDPNK",
-    "titulo": "Suright Borrachas elásticas musculações, bandas elásticas musculação antiderrapantes de tecido, fitas elásticas músculos 3 níveis de exercício para gluteos, anca, pernas, ioga, pilates, Crossfit, Fitness",
-    "preco": "10,99 €",
-    "preco_anterior": "14,99 €",
-    "desconto": 27,
-    "categoria": "Desporto",
-    "link": "https://www.amazon.es/dp/B09N6QDPNK?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09N6QDPNK_quadrada.jpg",
-    "publicado_em": "2026-12-05T11:17:15.957606+00:00"
-  },
-  {
-    "asin": "B0HT3LSX7Q",
-    "titulo": "2026 Auriculares sem fios Bluetooth 5.4, auriculares Bluetooth HiFi estéreo, EQ personalizável em app/60H auriculares sem fios, 4 ENC cancelamento de ruído, ecrã LED/USB-C, IPX7 impermeável",
-    "preco": "26,99 €",
-    "preco_anterior": "99,99 €",
-    "desconto": 73,
-    "categoria": "Áudio",
-    "link": "https://www.amazon.es/dp/B0HT3LSX7Q?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HT3LSX7Q_quadrada.jpg",
-    "publicado_em": "2026-12-05T11:17:15.957606+00:00"
-  },
-  {
-    "asin": "B0F32ZKF6P",
-    "titulo": "Dove sabão em pastilha Dragon Fruit para rosto, corpo e mãos, 90 g",
-    "preco": "0,89 €",
-    "preco_anterior": "1,20 €",
-    "desconto": 26,
-    "categoria": "Beleza",
-    "link": "https://www.amazon.es/dp/B0F32ZKF6P?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F32ZKF6P_quadrada.jpg",
-    "publicado_em": "2026-12-05T08:09:17.022353+00:00"
-  },
-  {
-    "asin": "B0FGQ9J5BK",
-    "titulo": "Pourbibi Blocos magnéticos construção crianças, magnéticos crianças | Brinquedos crianças 3 anos, peças de construção magnética, brinquedo criativo Montessori para3 4 5 6 7 8 9 10 anos, Natal",
-    "preco": "19,99 €",
-    "preco_anterior": "29,99 €",
-    "desconto": 33,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B0FGQ9J5BK?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FGQ9J5BK_quadrada.jpg",
-    "publicado_em": "2026-12-05T08:09:17.022353+00:00"
   }
 ]
