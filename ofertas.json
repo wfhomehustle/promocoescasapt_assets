@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B00MBEFGUM",
+    "titulo": "Tetra FilterActive 250 ml contém bactérias iniciadoras vivas e bactérias de limpeza redutoras de lama",
+    "preco": "7,59 €",
+    "preco_anterior": "13,99 €",
+    "desconto": 46,
+    "categoria": "Animais",
+    "link": "https://www.amazon.es/dp/B00MBEFGUM?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00MBEFGUM_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
+    "asin": "B0FYDLMRWD",
+    "titulo": "Selfie stick e tripé para celular, 170 cm Tripe Telemovel portátil com controle remoto, compatível com iPhone/Android",
+    "preco": "9,54 €",
+    "preco_anterior": "14,99 €",
+    "desconto": 36,
+    "categoria": "Smartphones",
+    "link": "https://www.amazon.es/dp/B0FYDLMRWD?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FYDLMRWD_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
+    "asin": "B0F71BG423",
+    "titulo": "NEW'C Protetor de ecrã para iPhone 17, 17 Pro/16 Pro | Ferramenta de instalação automática incluída, 3 unidades, transparente, dureza 9H, anti-riscos, sem bolhas",
+    "preco": "7,55 €",
+    "preco_anterior": "11,99 €",
+    "desconto": 37,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B0F71BG423?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F71BG423_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
+    "asin": "B0FQHY9WMM",
+    "titulo": "Hayayu Mochila 40 x 30 x 20, mochilas de cabine para Ryanair 40 x 20 x 30 | Malas de viagem mulher homem bagagem de mão 40 x 30 x 20 mala viagem 24 L com orifício de carga e bolso anti-roubo",
+    "preco": "23,99 €",
+    "preco_anterior": "33,99 €",
+    "desconto": 29,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0FQHY9WMM?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FQHY9WMM_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
+    "asin": "B0HNJ8DRJW",
+    "titulo": "2026 Relógio inteligente com voz AI para homem e mulher, com chamadas HD WhatsApp com notificação, 4.7 cm, Smartwatch para homem com mais de 365 mostradores de relógio, mais de 120 desportos, IP68",
+    "preco": "20,00 €",
+    "preco_anterior": "99,99 €",
+    "desconto": 80,
+    "categoria": "Wearables",
+    "link": "https://www.amazon.es/dp/B0HNJ8DRJW?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HNJ8DRJW_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
+    "asin": "B0FDGNZRPR",
+    "titulo": "Pistola de silicone quente mini anti-gotejamento, 30 W com 30 barras de 7 | Pistola de cauda térmica mini com cabo, aquecimento rápido para trabalhos manuais, bricolage, bricolage e trabalhos criativos",
+    "preco": "10,44 €",
+    "preco_anterior": "13,99 €",
+    "desconto": 25,
+    "categoria": "Ferramentas",
+    "link": "https://www.amazon.es/dp/B0FDGNZRPR?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FDGNZRPR_quadrada.jpg",
+    "publicado_em": "2026-12-11T08:10:47.010065+00:00"
+  },
+  {
     "asin": "B077MG6DDP",
     "titulo": "Puma Smash V2 L, Sapatilhas de Desporto unissexo para adulto, Puma White Puma Black, 44 UE",
     "preco": "26,00 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0FT36QGL9?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FT36QGL9_quadrada.jpg",
     "publicado_em": "2026-12-09T11:20:32.342900+00:00"
-  },
-  {
-    "asin": "B009FUF6DM",
-    "titulo": "Amazon Basics Pano de limpeza de microfibra, 30,5 cm x 40,5 cm, 24 unidades, multicolorido",
-    "preco": "8,39 €",
-    "preco_anterior": "11,99 €",
-    "desconto": 30,
-    "categoria": "Carros e Motas",
-    "link": "https://www.amazon.es/dp/B009FUF6DM?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B009FUF6DM_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
-  },
-  {
-    "asin": "B00NTCH52W",
-    "titulo": "Amazon Basics - Pacote de 20 pilhas alcalinas AA de alto desempenho, 1,5 volts, vida útil de 10 anos",
-    "preco": "7,53 €",
-    "preco_anterior": "10,41 €",
-    "desconto": 28,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B00NTCH52W?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00NTCH52W_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
-  },
-  {
-    "asin": "B0C7VC6D92",
-    "titulo": "Balança de cozinha digital, balança digital de 10 kg, medição precisa até 1 g, balança de alimentos elegante, tela Lcd, função de tara (preto)",
-    "preco": "6,94 €",
-    "preco_anterior": "9,99 €",
-    "desconto": 31,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B0C7VC6D92?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0C7VC6D92_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
-  },
-  {
-    "asin": "B0C2S2J7JP",
-    "titulo": "Amazon Echo Spot, Relógio inteligente com alarme e som vibrante + Alexa, Preto",
-    "preco": "44,99 €",
-    "preco_anterior": "119,99 €",
-    "desconto": 63,
-    "categoria": "Wearables",
-    "link": "https://www.amazon.es/dp/B0C2S2J7JP?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0C2S2J7JP_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
-  },
-  {
-    "asin": "B008EK6XEK",
-    "titulo": "Asmodee Duplo clássico, conjunto de cartas de observação e velocidade | para crianças e adultos, jogo de mesa, 15 minutos de jogos, a partir de 6 anos, 2-8 jogadores",
-    "preco": "11,79 €",
-    "preco_anterior": "15,99 €",
-    "desconto": 26,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B008EK6XEK?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B008EK6XEK_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
-  },
-  {
-    "asin": "B0CZP1RX8B",
-    "titulo": "URAQT Transformador de 220 V a 24 V, 200 W, de comutação compacta, 16,6 A Driver fonte de alimentação de voltagem constante para faixa LED, lâmpadas e luzes de interior",
-    "preco": "10,19 €",
-    "preco_anterior": "13,99 €",
-    "desconto": 27,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B0CZP1RX8B?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CZP1RX8B_quadrada.jpg",
-    "publicado_em": "2026-12-09T08:06:50.140519+00:00"
   }
 ]
