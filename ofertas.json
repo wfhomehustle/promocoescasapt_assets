@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B075LG1P79",
+    "titulo": "Beurer HD 75 Manta elétrica, manta térmica aconchegante com 6 ajustes de temperatura, sistema de segurança e desconexão automática, lavável à máquina, cor marrom, 180 x 130 cm",
+    "preco": "44,99 €",
+    "preco_anterior": "55,90 €",
+    "desconto": 20,
+    "categoria": "Desporto",
+    "link": "https://www.amazon.es/dp/B075LG1P79?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B075LG1P79_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
+    "asin": "B07DPRW46T",
+    "titulo": "Swarovski Brincos de argola Attract Trilogy, tamanho redondo, branco, banho de ródio",
+    "preco": "63,34 €",
+    "preco_anterior": "99,00 €",
+    "desconto": 36,
+    "categoria": "Outros",
+    "link": "https://www.amazon.es/dp/B07DPRW46T?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07DPRW46T_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
+    "asin": "B089XX5824",
+    "titulo": "CAZON Tensiómetro de braço, monitor de pressão arterial para uso doméstico máquina de pressão arterial de braço detector eletrónico de frequência cardíaca com bracelete 22-40 cm",
+    "preco": "16,14 €",
+    "preco_anterior": "20,99 €",
+    "desconto": 23,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B089XX5824?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B089XX5824_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
+    "asin": "B08LYYQKRD",
+    "titulo": "Helly Hansen Homens casaco isolante Crew 2.0, azul-marinho, M",
+    "preco": "97,78 €",
+    "preco_anterior": "180,00 €",
+    "desconto": 46,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08LYYQKRD?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08LYYQKRD_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
+    "asin": "B0BVMM5L8N",
+    "titulo": "Dodot Fraldas bebé sensível tamanho 4, 172 fraldas, 9 kg - 14 kg, ótima | Proteção ideal para a pele do bebé, até 12 h anti-fugas, conforto e suavidade em cada mudança",
+    "preco": "64,49 €",
+    "preco_anterior": "80,84 €",
+    "desconto": 20,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B0BVMM5L8N?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BVMM5L8N_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
+    "asin": "B0F4C96KZG",
+    "titulo": "27000 mAh Iniciador de baterias de carro com compressor de ar/18 W carregamento rápido/luz LED de 1600 lúmenes/160 W DC out/ecrã LCD/carregamento rápido 3,0 (All Gas ou 12 L Diesel) UTRAI 8000A JJJJA",
+    "preco": "89,99 €",
+    "preco_anterior": "116,99 €",
+    "desconto": 23,
+    "categoria": "Carros e Motas",
+    "link": "https://www.amazon.es/dp/B0F4C96KZG?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F4C96KZG_quadrada.jpg",
+    "publicado_em": "2026-12-11T14:14:44.649604+00:00"
+  },
+  {
     "asin": "B0FL7GTVGW",
     "titulo": "RUBY 1800 contas para enfiar crianças, contas de bricolage para pulseiras, artesanato, argila de polímero, conjunto de contas, colares, artesanato, presentes de aniversário, brinquedos para 5, 6-12, 13",
     "preco": "12,21 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0H74TDDJQ?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H74TDDJQ_quadrada.jpg",
     "publicado_em": "2026-12-09T17:09:18.734790+00:00"
-  },
-  {
-    "asin": "B0FJJBRY5T",
-    "titulo": "My Mini Baby Sweet Hearts Série 1 2 pacotes de ZURU - cápsula surpresa colecionável com boneca para bebê, acessórios e conjunto de jogos, brinquedo em miniatura realista para meninas de 3+ anos",
-    "preco": "15,49 €",
-    "preco_anterior": "19,99 €",
-    "desconto": 23,
-    "categoria": "Bebé",
-    "link": "https://www.amazon.es/dp/B0FJJBRY5T?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FJJBRY5T_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
-  },
-  {
-    "asin": "B07H5X7RH5",
-    "titulo": "Tênis feminino Skechers Uno - Stand on Air, 38 UE",
-    "preco": "39,99 €",
-    "preco_anterior": "79,95 €",
-    "desconto": 50,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B07H5X7RH5?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07H5X7RH5_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
-  },
-  {
-    "asin": "B0CJYLFL19",
-    "titulo": "OOONO Co-Driver 2 Alertas de radares e perigos em tempo real | sem subscrição, recarregável USB-C | compatível com Apple CarPlay e Android Auto | fácil instalação e uso intuitivo",
-    "preco": "44,95 €",
-    "preco_anterior": "66,00 €",
-    "desconto": 32,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0CJYLFL19?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CJYLFL19_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
-  },
-  {
-    "asin": "B0B7X8392G",
-    "titulo": "SteelSeries Arctis Nova 1 - Auscultadores Gaming Com Cabo Multissistema - Controladores Hi-Fi - Áudio Espacial 360° - Almofadas de Espuma com Memória - Ultraleves - PC, PS5, PS4, Xbox - Branco",
-    "preco": "25,71 €",
-    "preco_anterior": "69,99 €",
-    "desconto": 63,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B0B7X8392G?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0B7X8392G_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
-  },
-  {
-    "asin": "B0DSJJ2G6N",
-    "titulo": "Brinquedos para crianças de 3 anos, caixa de ferramentas de madeira | Brinquedo infantil 3 4 anos de construção com parafuso elétrico e avental para crianças, presente crianças 3 4 5 anos",
-    "preco": "25,18 €",
-    "preco_anterior": "33,99 €",
-    "desconto": 26,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B0DSJJ2G6N?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DSJJ2G6N_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
-  },
-  {
-    "asin": "B0002M6CVC",
-    "titulo": "Ernie Ball Regular Slinky - Cordas para guitarra elétrica, enrolamento de níquel, 1 pacote, calibre 10-46",
-    "preco": "5,60 €",
-    "preco_anterior": "9,00 €",
-    "desconto": 38,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B0002M6CVC?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0002M6CVC_quadrada.jpg",
-    "publicado_em": "2026-12-09T14:11:04.369711+00:00"
   }
 ]
