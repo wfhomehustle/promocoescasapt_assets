@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B07WKN8NQQ",
+    "titulo": "Philips Termômetro digital Avent (modelo SCH480/00)",
+    "preco": "14,99 €",
+    "preco_anterior": "19,99 €",
+    "desconto": 25,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B07WKN8NQQ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07WKN8NQQ_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
+    "asin": "B08R9NZ65K",
+    "titulo": "Axe Dark Temptation desodorizante - 150 ml, conjunto de 6, a embalagem pode variar",
+    "preco": "13,08 €",
+    "preco_anterior": "18,60 €",
+    "desconto": 30,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B08R9NZ65K?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08R9NZ65K_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
+    "asin": "B0F979GZ8B",
+    "titulo": "Mattel Games UNO Liars Caixa de lata, 7+, 2-6 jogadores | Jogo de lanternas e enganos; supera os outros em noites de jogo em família, para crianças e adolescentes, JLH68",
+    "preco": "9,65 €",
+    "preco_anterior": "14,49 €",
+    "desconto": 33,
+    "categoria": "Brinquedos",
+    "link": "https://www.amazon.es/dp/B0F979GZ8B?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F979GZ8B_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
+    "asin": "B00GY2JCXE",
+    "titulo": "Multicentrum Mulher multivitamínico multimineral sem glúten, 30 comprimidos | Ajude ou seu corpo, defesas e memória, vitaminas C e D, tiamina, ácido pantoténico, ferro, zinco e selénio, sem lactose",
+    "preco": "8,95 €",
+    "preco_anterior": "13,98 €",
+    "desconto": 36,
+    "categoria": "Suplementos",
+    "link": "https://www.amazon.es/dp/B00GY2JCXE?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00GY2JCXE_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
+    "asin": "B0H8858KZ8",
+    "titulo": "Miquelrius - Agenda 2027 Dia por página A5+, preto | Cobertura de polipropileno, espiral, papel extra opaco 80 g/m2, FSC, cantos micro-perfurados, espanhol, inglês e português",
+    "preco": "10,32 €",
+    "preco_anterior": "14,74 €",
+    "desconto": 30,
+    "categoria": "Escritório",
+    "link": "https://www.amazon.es/dp/B0H8858KZ8?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H8858KZ8_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
+    "asin": "B09XBG11G1",
+    "titulo": "Gutriff Bolsa de perna com alças ajustáveis para homens e mulheres, coxa e bolsa desportiva para corrida, equitação, motocicleta, desporto, trabalho, Preto, L, Casual",
+    "preco": "13,67 €",
+    "preco_anterior": "16,99 €",
+    "desconto": 20,
+    "categoria": "Carros e Motas",
+    "link": "https://www.amazon.es/dp/B09XBG11G1?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09XBG11G1_quadrada.jpg",
+    "publicado_em": "2026-12-23T14:10:45.188319+00:00"
+  },
+  {
     "asin": "B09H5MT5GG",
     "titulo": "Gobikey Luzes bicicleta dianteira e traseira, luz bicicleta recarregável | Luz de bicicleta dianteira super brilhante com tampão, impermeável IP65, 3 + 4 modos, para ciclismo de montanha e estrada",
     "preco": "11,75 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0F6N9P6B2?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F6N9P6B2_quadrada.jpg",
     "publicado_em": "2026-12-21T14:10:51.388654+00:00"
-  },
-  {
-    "asin": "B0HTF8748S",
-    "titulo": "Relógio inteligente para homem e mulher, com chamada, 3.53 cm, relógio militar, com 112 modos, impermeável IP68, podómetro, monitorização do sono, pulsómetro, relógio desportivo para Android iOS",
-    "preco": "29,99 €",
-    "preco_anterior": "129,99 €",
-    "desconto": 77,
-    "categoria": "Wearables",
-    "link": "https://www.amazon.es/dp/B0HTF8748S?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HTF8748S_quadrada.jpg",
-    "publicado_em": "2026-12-21T14:10:51.388654+00:00"
-  },
-  {
-    "asin": "B0G715YYFW",
-    "titulo": "Brinquedos bebês 0 6 8 10 12 18 meses, chocalhos bebês 0-6 meses brinquedos chocalho meias e bonecas para bebê 6-18 meses presente bebê recém-nascido 0-12 meses crianças Montessori bebê 0-6-18 meses",
-    "preco": "19,99 €",
-    "preco_anterior": "27,99 €",
-    "desconto": 29,
-    "categoria": "Bebé",
-    "link": "https://www.amazon.es/dp/B0G715YYFW?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0G715YYFW_quadrada.jpg",
-    "publicado_em": "2026-12-21T14:10:51.388654+00:00"
-  },
-  {
-    "asin": "B000B6MKMO",
-    "titulo": "Hot Wheels Pack de 10 (modelos podem variar) | Multipack de 10 camiões e carros em escala 1:64, coleção instantânea para crianças e colecionadores, 54886",
-    "preco": "13,99 €",
-    "preco_anterior": "24,99 €",
-    "desconto": 44,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B000B6MKMO?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B000B6MKMO_quadrada.jpg",
-    "publicado_em": "2026-12-21T11:17:23.219241+00:00"
-  },
-  {
-    "asin": "B00Q78TL4K",
-    "titulo": "MENFORSAN Eliminador Enzimático de Urinas para Animais de Estimação | Elimina Manchas Recentes | Decompõe Resíduos Orgânicos | Sem Fragrância | Incolor | 500 ml",
-    "preco": "6,46 €",
-    "preco_anterior": "9,45 €",
-    "desconto": 32,
-    "categoria": "Animais",
-    "link": "https://www.amazon.es/dp/B00Q78TL4K?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00Q78TL4K_quadrada.jpg",
-    "publicado_em": "2026-12-21T11:17:23.219241+00:00"
-  },
-  {
-    "asin": "B0CD7XSDV7",
-    "titulo": "Kikkoman Molho de soja com baixo teor de sal 975 ml | 43% menos sal",
-    "preco": "8,34 €",
-    "preco_anterior": "12,00 €",
-    "desconto": 31,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B0CD7XSDV7?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CD7XSDV7_quadrada.jpg",
-    "publicado_em": "2026-12-21T11:17:23.219241+00:00"
-  },
-  {
-    "asin": "B079X5F835",
-    "titulo": "RENOVA Toalhas de secagem de mãos Zig-Zag Love & Action, 15 x 180 unidades, 2700 no total, 15 embalagens de 180 unidades, 2700 toalhas no total, papel kraft, 2 camadas",
-    "preco": "21,49 €",
-    "preco_anterior": "33,14 €",
-    "desconto": 35,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B079X5F835?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B079X5F835_quadrada.jpg",
-    "publicado_em": "2026-12-21T11:17:23.219241+00:00"
   }
 ]
