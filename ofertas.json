@@ -1,5 +1,38 @@
 [
   {
+    "asin": "B08GYZWVFH",
+    "titulo": "DAFENP Calças de caminhada para homem, impermeáveis e térmicas, para montanha, caminhadas, esqui, snowboard, inverno, forro polar, ao ar livre",
+    "preco": "35,26 €",
+    "preco_anterior": "47,99 €",
+    "desconto": 27,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08GYZWVFH?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08GYZWVFH_quadrada.jpg",
+    "publicado_em": "2026-12-24T20:11:38.342739+00:00"
+  },
+  {
+    "asin": "B000KKLXDS",
+    "titulo": "EASTPAK THE ONE Mala Tiracolo, 2,5 L - Preto (Negro)",
+    "preco": "15,00 €",
+    "preco_anterior": "30,00 €",
+    "desconto": 50,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B000KKLXDS?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B000KKLXDS_quadrada.jpg",
+    "publicado_em": "2026-12-24T20:11:38.342739+00:00"
+  },
+  {
+    "asin": "B09QLG3QWH",
+    "titulo": "Pepe Jeans PMS30839 Sapatilhas para homem, branco, confortáveis, cordões e piso de borracha antiderrapante homem sapatilhas brancas 43",
+    "preco": "34,24 €",
+    "preco_anterior": "68,00 €",
+    "desconto": 50,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B09QLG3QWH?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09QLG3QWH_quadrada.jpg",
+    "publicado_em": "2026-12-24T20:11:38.342739+00:00"
+  },
+  {
     "asin": "B01EOX08VY",
     "titulo": "Helly Hansen Casaco Dubliner para homem, azul marinho, S",
     "preco": "76,15 €",
@@ -625,38 +658,5 @@
     "link": "https://www.amazon.es/dp/B0872MWT76?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0872MWT76_quadrada.jpg",
     "publicado_em": "2026-12-22T20:11:54.342299+00:00"
-  },
-  {
-    "asin": "B0DQD457KX",
-    "titulo": "INIU 10000 mAh Power Bank, ultra mini 45 W carregamento rápido bateria | Cabo USB C removível, adequado para avião, essenciais de viagem, bateria portátil para iPhone 18 17 16 Duo Samsung Xiaomi etc",
-    "preco": "30,67 €",
-    "preco_anterior": "39,99 €",
-    "desconto": 23,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0DQD457KX?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DQD457KX_quadrada.jpg",
-    "publicado_em": "2026-12-22T17:05:56.177092+00:00"
-  },
-  {
-    "asin": "B00VGIPPX2",
-    "titulo": "Levi'S 511 Slim Fit Black Stone - 511 Slim Fit Stretch - descontinuado homem, Rock Cod",
-    "preco": "41,83 €",
-    "preco_anterior": "120,00 €",
-    "desconto": 65,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B00VGIPPX2?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00VGIPPX2_quadrada.jpg",
-    "publicado_em": "2026-12-22T17:05:56.177092+00:00"
-  },
-  {
-    "asin": "B07VNCKKW3",
-    "titulo": "BIIB Presentes originais para homem, caneta multifuncional, LED | Presentes de Natal para homem, presente de bombeiros, calendário advento presente homens aniversário, ferramenta multifuncional",
-    "preco": "15,99 €",
-    "preco_anterior": "19,99 €",
-    "desconto": 20,
-    "categoria": "Escritório",
-    "link": "https://www.amazon.es/dp/B07VNCKKW3?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07VNCKKW3_quadrada.jpg",
-    "publicado_em": "2026-12-22T17:05:56.177092+00:00"
   }
 ]
