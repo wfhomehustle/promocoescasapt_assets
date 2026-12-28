@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B0DH4W4QYK",
+    "titulo": "Mr. Wonderful - Caneta + lápis infinito 2 em 1 - Eu digo a você - Ferramenta de escrita dupla - Caneta tinta preta",
+    "preco": "3,95 €",
+    "preco_anterior": "7,95 €",
+    "desconto": 50,
+    "categoria": "Escritório",
+    "link": "https://www.amazon.es/dp/B0DH4W4QYK?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DH4W4QYK_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
+    "asin": "B08SQPBWCJ",
+    "titulo": "SAGUARO Homem Barefoot sapatilhas mulher sapatilhas minimalistas respiráveis sapatilhas de Trail Running, Vitality III - sapatos Barefoot preto de carbono, Gr.40",
+    "preco": "31,98 €",
+    "preco_anterior": "46,99 €",
+    "desconto": 32,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08SQPBWCJ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08SQPBWCJ_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
+    "asin": "B09P1RJ1P7",
+    "titulo": "SPC Titan - Capa para idosos com teclas grandes, preto | Fácil de usar, volume campainha alta (100 dB), configuração remota desde App SPC Care e 2 memórias diretas",
+    "preco": "26,99 €",
+    "preco_anterior": "34,95 €",
+    "desconto": 23,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B09P1RJ1P7?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09P1RJ1P7_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
+    "asin": "B0GLDN1WJM",
+    "titulo": "Brinquedos Montessori de madeira 4 em 1 para menina, 1 ano, presente para | Presente para bebê de 1 ano, conjunto de martelos, xilofone bebê, pesca magnética e labirinto numérico",
+    "preco": "19,94 €",
+    "preco_anterior": "29,99 €",
+    "desconto": 34,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B0GLDN1WJM?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0GLDN1WJM_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
+    "asin": "B0H4MBBDGC",
+    "titulo": "Ateroll Aquecedor de baixo consumo de 1500 W, oscilação de 75°, 3 modos | Modo ECO de economia de energia, aquecedor silencioso com termostato, temporizador 8H, bloqueio infantil e proteção",
+    "preco": "36,76 €",
+    "preco_anterior": "59,99 €",
+    "desconto": 39,
+    "categoria": "Ferramentas",
+    "link": "https://www.amazon.es/dp/B0H4MBBDGC?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H4MBBDGC_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
+    "asin": "B0HF4T91J8",
+    "titulo": "Oral-B iO 2 escovas de dentes elétricas pretas, conjunto de 2 | Escova dentária com 2 cabeças, estojo de viagem, 3 níveis de intensidade, sensor de pressão e temporizador",
+    "preco": "69,95 €",
+    "preco_anterior": "144,95 €",
+    "desconto": 52,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B0HF4T91J8?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HF4T91J8_quadrada.jpg",
+    "publicado_em": "2026-12-28T11:17:25.130057+00:00"
+  },
+  {
     "asin": "B0FHKLTSS6",
     "titulo": "Hot Wheels Pacote de 5 carros Ferrari em escala 1:64 | Conjunto oficial licenciado de 5 veículos Ferrari de metal fundido para brincar ou expor, coleção, JLN12",
     "preco": "6,99 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0H2B2KD2H?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H2B2KD2H_quadrada.jpg",
     "publicado_em": "2026-12-26T11:17:22.496407+00:00"
-  },
-  {
-    "asin": "B0CKSS4MF5",
-    "titulo": "Helly Hansen Men's Crew Hooded Jacket 2.0 597 Marinha G",
-    "preco": "107,95 €",
-    "preco_anterior": "165,00 €",
-    "desconto": 35,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0CKSS4MF5?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CKSS4MF5_quadrada.jpg",
-    "publicado_em": "2026-12-26T11:17:22.496407+00:00"
-  },
-  {
-    "asin": "B0FGMQJ1F4",
-    "titulo": "3 pares estrela lua brincos mulher prata antialérgicos minimalistas jóias para mulher",
-    "preco": "11,99 €",
-    "preco_anterior": "15,99 €",
-    "desconto": 25,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B0FGMQJ1F4?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FGMQJ1F4_quadrada.jpg",
-    "publicado_em": "2026-12-26T08:06:47.368017+00:00"
-  },
-  {
-    "asin": "B0DMZG9WWM",
-    "titulo": "Amazon Basics Conjunto de marcadores pastel, tinta à prova de manchas, para Bíblias, ponta chanfrada, Pacote de 10, Sortido",
-    "preco": "4,33 €",
-    "preco_anterior": "8,71 €",
-    "desconto": 50,
-    "categoria": "Escritório",
-    "link": "https://www.amazon.es/dp/B0DMZG9WWM?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DMZG9WWM_quadrada.jpg",
-    "publicado_em": "2026-12-26T08:06:47.368017+00:00"
-  },
-  {
-    "asin": "B0FM7SQGN7",
-    "titulo": "Aquecedor de mãos recarregável 2 em 1, aquece as mãos elétrico com duração de até 9 horas, aquecedores de mãos com 4 modos de 40 - 55 °C, ideal para desportos ao ar livre/golfe/acampamento/presente",
-    "preco": "14,24 €",
-    "preco_anterior": "19,99 €",
-    "desconto": 29,
-    "categoria": "Desporto",
-    "link": "https://www.amazon.es/dp/B0FM7SQGN7?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FM7SQGN7_quadrada.jpg",
-    "publicado_em": "2026-12-26T08:06:47.368017+00:00"
-  },
-  {
-    "asin": "B07ZCY9XZ9",
-    "titulo": "SLATOR Candeeiro de mesa LED, candeeiro de mesa (cuidado ocular, porta USB, 5 modos, 10 níveis de brilho, temporizador de 30/60 min, função de memória)",
-    "preco": "19,60 €",
-    "preco_anterior": "26,16 €",
-    "desconto": 25,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B07ZCY9XZ9?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07ZCY9XZ9_quadrada.jpg",
-    "publicado_em": "2026-12-26T08:06:47.368017+00:00"
-  },
-  {
-    "asin": "B01980UMF0",
-    "titulo": "MENFORSAN Champô Aloe Vera para cães, hidratação em profundidade, ação anti-irritações e antim-ézemas, 100% natural, herbácea | 1 L",
-    "preco": "7,99 €",
-    "preco_anterior": "9,99 €",
-    "desconto": 20,
-    "categoria": "Animais",
-    "link": "https://www.amazon.es/dp/B01980UMF0?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01980UMF0_quadrada.jpg",
-    "publicado_em": "2026-12-26T08:06:47.368017+00:00"
   }
 ]
