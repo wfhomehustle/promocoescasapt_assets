@@ -1,5 +1,38 @@
 [
   {
+    "asin": "B0CWPHDN94",
+    "titulo": "Mukua Perth Woman, casaco polar mulher, cor ivory, tamanho M",
+    "preco": "12,69 €",
+    "preco_anterior": "15,99 €",
+    "desconto": 21,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0CWPHDN94?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CWPHDN94_quadrada.jpg",
+    "publicado_em": "2026-12-28T20:12:06.594089+00:00"
+  },
+  {
+    "asin": "B004XC4JOO",
+    "titulo": "Panama Jack Panamá 03 Botas de combate para homem, 44 UE",
+    "preco": "85,20 €",
+    "preco_anterior": "169,00 €",
+    "desconto": 50,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B004XC4JOO?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B004XC4JOO_quadrada.jpg",
+    "publicado_em": "2026-12-28T20:12:06.594089+00:00"
+  },
+  {
+    "asin": "B096KLMKZC",
+    "titulo": "Skechers Um - Shimmer Away, sapatilhas desportivas para mulher, White Durabuck Rose Gold Duraleather Trim, 38 UE",
+    "preco": "45,45 €",
+    "preco_anterior": "89,95 €",
+    "desconto": 49,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B096KLMKZC?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B096KLMKZC_quadrada.jpg",
+    "publicado_em": "2026-12-28T20:12:06.594089+00:00"
+  },
+  {
     "asin": "B0CKSRZY53",
     "titulo": "Helly Hansen Men's Crew Jacket 2.0 001 White M M M",
     "preco": "76,47 €",
@@ -624,39 +657,6 @@
     "categoria": "Beleza",
     "link": "https://www.amazon.es/dp/B09BD7L35V?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09BD7L35V_quadrada.jpg",
-    "publicado_em": "2026-12-26T17:05:42.494205+00:00"
-  },
-  {
-    "asin": "B0DTQF1MQT",
-    "titulo": "Amazon Echo Show 8 (última geração): ecrã HD de 8,7\" com áudio espacial (cinzento grafite), com acesso antecipado à Alexa+",
-    "preco": "109,99 €",
-    "preco_anterior": "219,99 €",
-    "desconto": 50,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0DTQF1MQT?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DTQF1MQT_quadrada.jpg",
-    "publicado_em": "2026-12-26T17:05:42.494205+00:00"
-  },
-  {
-    "asin": "B07C1V3V9F",
-    "titulo": "Jack & Jones Jjebasic Knit Crew Neck Noos Camisola para homem - XXL Azul (Navy Blazer Detail: Twisted With Jet Stream)",
-    "preco": "21,59 €",
-    "preco_anterior": "29,99 €",
-    "desconto": 28,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B07C1V3V9F?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07C1V3V9F_quadrada.jpg",
-    "publicado_em": "2026-12-26T17:05:42.494205+00:00"
-  },
-  {
-    "asin": "B00N9QH8XY",
-    "titulo": "Helly Hansen Unissexo HH Neceser 2, preto 2.0, STD",
-    "preco": "18,00 €",
-    "preco_anterior": "30,00 €",
-    "desconto": 40,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B00N9QH8XY?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00N9QH8XY_quadrada.jpg",
     "publicado_em": "2026-12-26T17:05:42.494205+00:00"
   }
 ]
