@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B08Y5KM8X4",
+    "titulo": "Joma Fato de Trinta Crianças, Preto-verde flúor, 10 anos",
+    "preco": "30,80 €",
+    "preco_anterior": "39,99 €",
+    "desconto": 23,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08Y5KM8X4?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08Y5KM8X4_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
+    "asin": "B07CHTTJ8B",
+    "titulo": "Levi's T-shirt SS Original Housemark para homem, Branco, Médio",
+    "preco": "16,51 €",
+    "preco_anterior": "25,00 €",
+    "desconto": 34,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B07CHTTJ8B?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07CHTTJ8B_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
+    "asin": "B0DCZMTJ34",
+    "titulo": "Miracase Suporte móvel carro [ventosa poderosa] suporte telemóvel carro | Sucção ultra forte, rotação de 360°, uso fácil com uma só mão, compatível com iPhone e telefone de 4-7,2\"",
+    "preco": "11,60 €",
+    "preco_anterior": "15,49 €",
+    "desconto": 25,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B0DCZMTJ34?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DCZMTJ34_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
+    "asin": "B0H294WYY1",
+    "titulo": "Philips OneBlade Original 360 lâminas, compatíveis com todas as alças OneBlade e Pro, 4 unidades (modelo QP440/60)",
+    "preco": "32,99 €",
+    "preco_anterior": "47,99 €",
+    "desconto": 31,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B0H294WYY1?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H294WYY1_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
+    "asin": "B0DBFDXKTD",
+    "titulo": "LEBENGOOD Bata de Mulher para Inverno - Robe de Mulher com Forro Polar, Batas de Casa para Senhora, Coralina, Aconchegante, Microfibra OEKO-TEX®, Pérola",
+    "preco": "23,90 €",
+    "preco_anterior": "34,90 €",
+    "desconto": 32,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0DBFDXKTD?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DBFDXKTD_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
+    "asin": "B0FXWWCL3L",
+    "titulo": "MateeyLife Alimentador elevado para gatos, 2 conjuntos, comedouro para | Alimentador elevado para gatos de cães pequenos, reduz a fadiga dos bigodes e antirregurgitação, branco e cinzento",
+    "preco": "9,05 €",
+    "preco_anterior": "12,99 €",
+    "desconto": 30,
+    "categoria": "Animais",
+    "link": "https://www.amazon.es/dp/B0FXWWCL3L?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FXWWCL3L_quadrada.jpg",
+    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
+  },
+  {
     "asin": "B0GLGWC9MB",
     "titulo": "Power Bank 10000mAh, Bateria Externa Carregamento Rápido 15W com Cabo USB-C | Cabo USB-C Integrado, 4 Saídas e 2 Entradas, LED, Apto para Avião e Viagem, Carregador Portátil para iPhone 18 17 16, Samsung",
     "preco": "14,99 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0HHDZRYFW?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HHDZRYFW_quadrada.jpg",
     "publicado_em": "2026-12-28T17:06:04.538341+00:00"
-  },
-  {
-    "asin": "B0DQWC5399",
-    "titulo": "Braun Aparador tudo em uma Série 7, AIO7565, azul | Kit de Styling 13 em 1 para barba, cabelo, orelhas, nariz e corpo, 14 comprimentos, 120 minutos de uso, lâmina ultra afiada",
-    "preco": "69,99 €",
-    "preco_anterior": "114,99 €",
-    "desconto": 39,
-    "categoria": "Beleza",
-    "link": "https://www.amazon.es/dp/B0DQWC5399?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DQWC5399_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
-  },
-  {
-    "asin": "B01GG1BHQC",
-    "titulo": "Hasbro Gaming, Risk: O jogo da conquista estratégica, exército de brinquedos, tabuleiro mundial, 42 territórios, 6 continentes, estratégia, jogos para festas, presente multijogador, ação e aventura",
-    "preco": "28,49 €",
-    "preco_anterior": "49,99 €",
-    "desconto": 43,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B01GG1BHQC?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01GG1BHQC_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
-  },
-  {
-    "asin": "B0F2GKDF8S",
-    "titulo": "LISEN 240 W Cabo USB C carregamento rápido 2 m, PD3.0 cabo USB C para tipo | 18 Gbps Cabo de carregamento rápido tipo C para iPhone 18 Pro Max iPhone Duo 17 16 Pro Max, MacBook iPad Air, S26 Pixel 9",
-    "preco": "5,30 €",
-    "preco_anterior": "9,99 €",
-    "desconto": 47,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0F2GKDF8S?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0F2GKDF8S_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
-  },
-  {
-    "asin": "1408856778",
-    "titulo": "Pack Harry Potter - The Complete Collection (English)",
-    "preco": "56,61 €",
-    "preco_anterior": "89,00 €",
-    "desconto": 36,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/1408856778?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_1408856778_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
-  },
-  {
-    "asin": "B0DVC6XWJK",
-    "titulo": "Lipton Chá gelado com sabor de manga maracujá, garrafa de 1 litro",
-    "preco": "1,00 €",
-    "preco_anterior": "1,49 €",
-    "desconto": 33,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B0DVC6XWJK?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DVC6XWJK_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
-  },
-  {
-    "asin": "B0HP9MTCNZ",
-    "titulo": "AcclaFit Relógio inteligente para homem e mulher, com chamadas Bluetooth, balcão redondo de 3.51 cm com 147+ modos desportivos, pulsómetro, monitor de sono, IP68 impermeável",
-    "preco": "39,99 €",
-    "preco_anterior": "149,99 €",
-    "desconto": 73,
-    "categoria": "Wearables",
-    "link": "https://www.amazon.es/dp/B0HP9MTCNZ?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HP9MTCNZ_quadrada.jpg",
-    "publicado_em": "2026-12-28T14:11:06.678605+00:00"
   }
 ]
