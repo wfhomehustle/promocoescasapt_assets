@@ -1,5 +1,27 @@
 [
   {
+    "asin": "B0CKSSP87F",
+    "titulo": "Helly Hansen Men's Crew Hooded Jacket 2.0 597 Navy M M M",
+    "preco": "107,95 €",
+    "preco_anterior": "165,00 €",
+    "desconto": 35,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0CKSSP87F?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CKSSP87F_quadrada.jpg",
+    "publicado_em": "2026-12-30T20:11:34.389964+00:00"
+  },
+  {
+    "asin": "B0BLCMLKMW",
+    "titulo": "PUMA Caven 2.0 Sapatilhas unissexo para adulto, puma branco-puma prateado",
+    "preco": "41,38 €",
+    "preco_anterior": "64,95 €",
+    "desconto": 36,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0BLCMLKMW?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BLCMLKMW_quadrada.jpg",
+    "publicado_em": "2026-12-30T20:11:34.389964+00:00"
+  },
+  {
     "asin": "B08Y5KM8X4",
     "titulo": "Joma Fato de Trinta Crianças, Preto-verde flúor, 10 anos",
     "preco": "30,80 €",
@@ -635,28 +657,6 @@
     "categoria": "Casa",
     "link": "https://www.amazon.es/dp/B0GTZ43RJQ?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0GTZ43RJQ_quadrada.jpg",
-    "publicado_em": "2026-12-28T17:06:04.538341+00:00"
-  },
-  {
-    "asin": "B07C27XLKT",
-    "titulo": "Jack & Jones Jjebasic Knit Crew Neck Noos Camisola para homem - XL Gris (Dark Grey Melange Dark Grey Melange)",
-    "preco": "19,80 €",
-    "preco_anterior": "29,99 €",
-    "desconto": 34,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B07C27XLKT?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07C27XLKT_quadrada.jpg",
-    "publicado_em": "2026-12-28T17:06:04.538341+00:00"
-  },
-  {
-    "asin": "B0HHDZRYFW",
-    "titulo": "Conyat 2026 Auriculares tradutores de línguas, 3em 1 AI auriculares tradutor, preto corvo",
-    "preco": "18,99 €",
-    "preco_anterior": "29,99 €",
-    "desconto": 37,
-    "categoria": "Áudio",
-    "link": "https://www.amazon.es/dp/B0HHDZRYFW?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HHDZRYFW_quadrada.jpg",
     "publicado_em": "2026-12-28T17:06:04.538341+00:00"
   }
 ]
