@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B0D7BSGM9H",
+    "titulo": "MATEIN Mochila 40 x 30 x 20, mochila de viagem para cabine de avião 40 x 30 | Expansível Travel Backpack 30 L bagagem de mão, mala de cabine 40 x 20 x 30 para Ryanair, homem, mulher, trabalho, viagens",
+    "preco": "20,99 €",
+    "preco_anterior": "32,99 €",
+    "desconto": 36,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0D7BSGM9H?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0D7BSGM9H_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
+    "asin": "B011KJ6WLU",
+    "titulo": "Retevis RT388 Walkie Talkie para Crianças PMR446, 8 Canais, Ecrã LCD, Lanterna, Vox, 10 Tonalidades de Chamada, Bloqueio de Canais, Walkie Talkie de Brinquedo para Crianças (Azul Escuro, 1 Par)",
+    "preco": "11,72 €",
+    "preco_anterior": "24,99 €",
+    "desconto": 53,
+    "categoria": "Brinquedos",
+    "link": "https://www.amazon.es/dp/B011KJ6WLU?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B011KJ6WLU_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
+    "asin": "B0D66HDQXG",
+    "titulo": "EasySMX X05 Comando Wireless para PC, Sticks e Gatilhos Hall, RGB, Branco | 7 cores e 5 modos de luz, 2.4 GHz/Bluetooth/com fio, 750 mAh até 10 h, Turbo, vibração dupla, PC/Switch/Android/iOS",
+    "preco": "21,59 €",
+    "preco_anterior": "29,99 €",
+    "desconto": 28,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B0D66HDQXG?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0D66HDQXG_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
+    "asin": "B0BR8JHGSP",
+    "titulo": "PORTENTUM Borrachas elásticas musculação kit de 150 lbs faixas elásticas para ioga calistenia Gym Crossfit TRX Pilates, ginástica em casa, fitas elásticas musculação com tornozeleiras e aderência para",
+    "preco": "15,60 €",
+    "preco_anterior": "19,49 €",
+    "desconto": 20,
+    "categoria": "Desporto",
+    "link": "https://www.amazon.es/dp/B0BR8JHGSP?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BR8JHGSP_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
+    "asin": "B01EB5XTDY",
+    "titulo": "Tefal Secure 5 Neo - Panela de pressão de 6L, Economia de energia até 50%, cozimento sob pressão, 2 programas, sistema de segurança de 5 pontos, adequado para todos os tipos de cozinha, adequado para",
+    "preco": "49,99 €",
+    "preco_anterior": "79,99 €",
+    "desconto": 38,
+    "categoria": "Eletrodomésticos",
+    "link": "https://www.amazon.es/dp/B01EB5XTDY?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01EB5XTDY_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
+    "asin": "B00MGON1SG",
+    "titulo": "EASTPAK PADDED PAK'R Mochila, 24 L, Cinzento (Black Denim), Tamanho único",
+    "preco": "38,50 €",
+    "preco_anterior": "55,00 €",
+    "desconto": 30,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B00MGON1SG?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00MGON1SG_quadrada.jpg",
+    "publicado_em": "2026-12-30T11:16:41.512612+00:00"
+  },
+  {
     "asin": "B095H9X4K3",
     "titulo": "Philips Série 5000 máquina de barbear elétrica para homem, máquina de barbear com aparador, 27 lâminas, cabeça flexível de 360o, 50 min de uso, seco e húmido, recarregável, camada, S5466/18, azul preto",
     "preco": "59,99 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0HF4T91J8?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HF4T91J8_quadrada.jpg",
     "publicado_em": "2026-12-28T11:17:25.130057+00:00"
-  },
-  {
-    "asin": "B0FHKLTSS6",
-    "titulo": "Hot Wheels Pacote de 5 carros Ferrari em escala 1:64 | Conjunto oficial licenciado de 5 veículos Ferrari de metal fundido para brincar ou expor, coleção, JLN12",
-    "preco": "6,99 €",
-    "preco_anterior": "11,99 €",
-    "desconto": 42,
-    "categoria": "Brinquedos",
-    "link": "https://www.amazon.es/dp/B0FHKLTSS6?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FHKLTSS6_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
-  },
-  {
-    "asin": "B06XXB493Q",
-    "titulo": "VTech - Toby Cachorro chocalho eletrônico com luz e voz, desenhos animados, multicoloridos, tamanho único (3480-184722), de 0 a 24 meses.",
-    "preco": "8,90 €",
-    "preco_anterior": "15,99 €",
-    "desconto": 44,
-    "categoria": "Animais",
-    "link": "https://www.amazon.es/dp/B06XXB493Q?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B06XXB493Q_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
-  },
-  {
-    "asin": "B07GS6ZS8J",
-    "titulo": "Logitech G G502 Hero rato Gaming com cabo, 25.600 dpi, preto | Alto desempenho, captor Hero 25K, RGB, peso personalizável, 11 botões programáveis, memória integrada, PC/Mac, rato PC",
-    "preco": "36,95 €",
-    "preco_anterior": "59,99 €",
-    "desconto": 38,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B07GS6ZS8J?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07GS6ZS8J_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
-  },
-  {
-    "asin": "B08834QLPC",
-    "titulo": "Swarovski Una Angelic Coleção pulseira, M, Cristal",
-    "preco": "45,75 €",
-    "preco_anterior": "68,00 €",
-    "desconto": 33,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B08834QLPC?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08834QLPC_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
-  },
-  {
-    "asin": "B0HJX72N6B",
-    "titulo": "POCO X8, smartphone 6G+128GB, preto, bateria de 8340 mAh e carga de 67 W | Ecrã AMOLED de 6,83\" 1,5K com proteção ocular, Snapdragon® 6s Gen 4, câmara OIS de 50 MP, 3500 nits, HyperOS 3",
-    "preco": "269,90 €",
-    "preco_anterior": "369,90 €",
-    "desconto": 27,
-    "categoria": "Smartphones",
-    "link": "https://www.amazon.es/dp/B0HJX72N6B?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HJX72N6B_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
-  },
-  {
-    "asin": "B00CXQ9GQ8",
-    "titulo": "DeLonghi DLS C002 de fluxo direto Branco - Filtro de água (950 g, 73 x 38 x 165 mm)",
-    "preco": "10,29 €",
-    "preco_anterior": "18,00 €",
-    "desconto": 43,
-    "categoria": "Casa",
-    "link": "https://www.amazon.es/dp/B00CXQ9GQ8?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00CXQ9GQ8_quadrada.jpg",
-    "publicado_em": "2026-12-28T08:06:42.409444+00:00"
   }
 ]
