@@ -1,5 +1,27 @@
 [
   {
+    "asin": "B0776ZTNPB",
+    "titulo": "Tommy Jeans Men's TJM Xslim Camisola Dm0Dm04411 White (Classic White) L -",
+    "preco": "16,80 €",
+    "preco_anterior": "29,90 €",
+    "desconto": 44,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0776ZTNPB?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0776ZTNPB_quadrada.jpg",
+    "publicado_em": "2027-01-01T20:12:06.635570+00:00"
+  },
+  {
+    "asin": "B0CB1TMJCZ",
+    "titulo": "Skechers Sapatilhas femininas Summits Artistry Chic, Black Mesh/Light Pink Trim, 38 UE",
+    "preco": "39,27 €",
+    "preco_anterior": "69,95 €",
+    "desconto": 44,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B0CB1TMJCZ?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CB1TMJCZ_quadrada.jpg",
+    "publicado_em": "2027-01-01T20:12:06.635570+00:00"
+  },
+  {
     "asin": "B001Y5196O",
     "titulo": "Calvin Klein Pacote de 3 cuecas Hip Brief para homem de algodão elástico, 998 Preto / branco / cinzento - preto / branco / cinzento, L",
     "preco": "29,62 €",
@@ -635,28 +657,6 @@
     "categoria": "Beleza",
     "link": "https://www.amazon.es/dp/B0H294WYY1?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H294WYY1_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
-  },
-  {
-    "asin": "B0DBFDXKTD",
-    "titulo": "LEBENGOOD Bata de Mulher para Inverno - Robe de Mulher com Forro Polar, Batas de Casa para Senhora, Coralina, Aconchegante, Microfibra OEKO-TEX®, Pérola",
-    "preco": "23,90 €",
-    "preco_anterior": "34,90 €",
-    "desconto": 32,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0DBFDXKTD?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DBFDXKTD_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
-  },
-  {
-    "asin": "B0FXWWCL3L",
-    "titulo": "MateeyLife Alimentador elevado para gatos, 2 conjuntos, comedouro para | Alimentador elevado para gatos de cães pequenos, reduz a fadiga dos bigodes e antirregurgitação, branco e cinzento",
-    "preco": "9,05 €",
-    "preco_anterior": "12,99 €",
-    "desconto": 30,
-    "categoria": "Animais",
-    "link": "https://www.amazon.es/dp/B0FXWWCL3L?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0FXWWCL3L_quadrada.jpg",
     "publicado_em": "2026-12-30T17:05:48.035788+00:00"
   }
 ]
