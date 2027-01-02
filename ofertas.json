@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B09MKR6KSV",
+    "titulo": "EDIFIT, Bola de Pilates, 55, 65 e 75, Exercício em Casa, Inclui Bomba, Fitball, Grávidas, Acessórios Yoga, Ginásio, Vários Tamanhos (65 cm, Azul)",
+    "preco": "12,44 €",
+    "preco_anterior": "16,99 €",
+    "desconto": 27,
+    "categoria": "Desporto",
+    "link": "https://www.amazon.es/dp/B09MKR6KSV?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B09MKR6KSV_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
+    "asin": "B0HQ3XT5LF",
+    "titulo": "Dual Sistema Smart Tracker Tag, localizador Bluetooth para Android e iOS | Localizador de objetos com Google Localizador e Pesquisa Apple, Bateria Substituível, Rastreador para Chaves, Malas e Mochila",
+    "preco": "29,99 €",
+    "preco_anterior": "89,99 €",
+    "desconto": 67,
+    "categoria": "Eletrónica",
+    "link": "https://www.amazon.es/dp/B0HQ3XT5LF?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HQ3XT5LF_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
+    "asin": "B0H755GHMC",
+    "titulo": "Qhot Microfone sem fios de lapela para iPhone/Android/PC, som claro com cancelamento de ruído, bateria de 10 horas, plug & play, ideal para Youtube, Vlog e podcasts",
+    "preco": "12,99 €",
+    "preco_anterior": "19,99 €",
+    "desconto": 35,
+    "categoria": "Smartphones",
+    "link": "https://www.amazon.es/dp/B0H755GHMC?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H755GHMC_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
+    "asin": "B00GUJ5S3Y",
+    "titulo": "Smint Tin hortelã, caramelo comprimido sem açúcar, 12 unidades de 35 g. (Total 420 gr.)",
+    "preco": "19,78 €",
+    "preco_anterior": "29,88 €",
+    "desconto": 34,
+    "categoria": "Casa",
+    "link": "https://www.amazon.es/dp/B00GUJ5S3Y?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00GUJ5S3Y_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
+    "asin": "B0DSW6SF34",
+    "titulo": "Tampa C230 - câmara de vigilância Wi-Fi interior 360º, 3K 5MP, detecção IA | Detecção de movimento, pessoas, animais de estimação, choro de bebé e muito mais. Visão noturna. Alarme luz e som. Suporta",
+    "preco": "32,99 €",
+    "preco_anterior": "46,99 €",
+    "desconto": 30,
+    "categoria": "Bebé",
+    "link": "https://www.amazon.es/dp/B0DSW6SF34?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DSW6SF34_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
+    "asin": "B0BGLTYW59",
+    "titulo": "Blocos magnéticos de construção, brinquedo educativo Montessori para meninos e meninas de 3 e 4 anos, blocos magnéticos para construção infantil, brinquedos para crianças de 3 anos",
+    "preco": "16,44 €",
+    "preco_anterior": "24,99 €",
+    "desconto": 34,
+    "categoria": "Brinquedos",
+    "link": "https://www.amazon.es/dp/B0BGLTYW59?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BGLTYW59_quadrada.jpg",
+    "publicado_em": "2027-01-02T11:17:26.785955+00:00"
+  },
+  {
     "asin": "B00JJS264M",
     "titulo": "Beaphar Pasta de dentes - para cães e gatos - com sabor de fígado - 100 g",
     "preco": "4,70 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B0HRKG9TXQ?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HRKG9TXQ_quadrada.jpg",
     "publicado_em": "2026-12-31T11:17:42.810984+00:00"
-  },
-  {
-    "asin": "B08MXT5VDK",
-    "titulo": "WaterWipes Sensitivo + Recém-Nascido & Baby Wipes, 9 Pacotes | 540 toalhitas 3 em 1 que limpam, protegem e cuidam da pele; 99,9% de água, sem perfume ou álcool",
-    "preco": "24,98 €",
-    "preco_anterior": "32,49 €",
-    "desconto": 23,
-    "categoria": "Bebé",
-    "link": "https://www.amazon.es/dp/B08MXT5VDK?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08MXT5VDK_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B0G3541Q8J",
-    "titulo": "Levi'S 559TM Relaxed Strt Jeans para homem, 559 Denim de Café Relaxado",
-    "preco": "39,50 €",
-    "preco_anterior": "52,26 €",
-    "desconto": 24,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0G3541Q8J?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0G3541Q8J_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B0HSVL8NJD",
-    "titulo": "Ancvet Adaptador sem fios 2 em 1 para CarPlay e Android Auto, Dongle USB-A/USB-C Plug & Play para carro, converte a conexão original por cabo, WiFi de banda dupla e reconexão automática",
-    "preco": "29,99 €",
-    "preco_anterior": "99,99 €",
-    "desconto": 70,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0HSVL8NJD?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0HSVL8NJD_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B0CSGYTQH4",
-    "titulo": "Korg TM70 Metrónomo e Afinador Cromático combinados - Preto",
-    "preco": "35,01 €",
-    "preco_anterior": "53,99 €",
-    "desconto": 35,
-    "categoria": "Outros",
-    "link": "https://www.amazon.es/dp/B0CSGYTQH4?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CSGYTQH4_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B000071LUD",
-    "titulo": "BIC Velleda Favoritos de quadro branco, ponta média (4,5 mm), ideal para uso escolar e escritórios, cores sortidas, caixa de 8",
-    "preco": "5,99 €",
-    "preco_anterior": "9,78 €",
-    "desconto": 39,
-    "categoria": "Escritório",
-    "link": "https://www.amazon.es/dp/B000071LUD?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B000071LUD_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B08BD4BHZ3",
-    "titulo": "Cillit Bang - Spray limpador removedor de gordura, para cozinhas e spray Sujidade e manchas de humidade, para casas de banho - Pack 2 x 750 ml",
-    "preco": "5,01 €",
-    "preco_anterior": "12,94 €",
-    "desconto": 61,
-    "categoria": "Beleza",
-    "link": "https://www.amazon.es/dp/B08BD4BHZ3?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08BD4BHZ3_quadrada.jpg",
-    "publicado_em": "2026-12-31T08:06:48.285291+00:00"
   }
 ]
