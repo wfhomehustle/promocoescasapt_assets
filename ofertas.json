@@ -1,5 +1,71 @@
 [
   {
+    "asin": "B00JJS264M",
+    "titulo": "Beaphar Pasta de dentes - para cães e gatos - com sabor de fígado - 100 g",
+    "preco": "4,70 €",
+    "preco_anterior": "5,99 €",
+    "desconto": 22,
+    "categoria": "Animais",
+    "link": "https://www.amazon.es/dp/B00JJS264M?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00JJS264M_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
+    "asin": "B01NBBYRD0",
+    "titulo": "TESA 4610 Fita americana básica 50 m x 50 mm preto",
+    "preco": "4,50 €",
+    "preco_anterior": "11,04 €",
+    "desconto": 59,
+    "categoria": "Escritório",
+    "link": "https://www.amazon.es/dp/B01NBBYRD0?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B01NBBYRD0_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
+    "asin": "B0BFQ9RD5B",
+    "titulo": "d'Alba Piedmont Italian White Truffle First Spray Serum, Vegan, 100 ml | Spray facial hidratante, sérum glow para pele radiante, não comedogénico, spray tudo-em-um, cuidados de pele coreanos",
+    "preco": "16,94 €",
+    "preco_anterior": "24,00 €",
+    "desconto": 29,
+    "categoria": "Beleza",
+    "link": "https://www.amazon.es/dp/B0BFQ9RD5B?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BFQ9RD5B_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
+    "asin": "B0BCQNN2LG",
+    "titulo": "LYVANAS Raspador de gelo para carro – rápido e potente com pega ergonômica | Raspador eficaz e seguro fabricado acessório para carro que protege luas",
+    "preco": "11,30 €",
+    "preco_anterior": "14,99 €",
+    "desconto": 25,
+    "categoria": "Carros e Motas",
+    "link": "https://www.amazon.es/dp/B0BCQNN2LG?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BCQNN2LG_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
+    "asin": "B08S2W84Y8",
+    "titulo": "SAGUARO Tênis de Trail Running Descalços Unissexo, Sapatilha Minimalista Confortável e Leve, Sapatos Descalços, 41 UE",
+    "preco": "33,17 €",
+    "preco_anterior": "42,99 €",
+    "desconto": 23,
+    "categoria": "Moda",
+    "link": "https://www.amazon.es/dp/B08S2W84Y8?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08S2W84Y8_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
+    "asin": "B00IM7BIY0",
+    "titulo": "Bosch Professional Conjunto de 32 unidades Ponta de aparafusar Extra Dura (Cruceta, Pozidriv, T-, Hex-, T-, TH-, S-Bit, Acessórios para berbequins rotativos e aparafusadores)",
+    "preco": "9,89 €",
+    "preco_anterior": "16,23 €",
+    "desconto": 39,
+    "categoria": "Outros",
+    "link": "https://www.amazon.es/dp/B00IM7BIY0?tag=poupamais-21",
+    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B00IM7BIY0_quadrada.jpg",
+    "publicado_em": "2027-01-02T08:06:51.274369+00:00"
+  },
+  {
     "asin": "B0776ZTNPB",
     "titulo": "Tommy Jeans Men's TJM Xslim Camisola Dm0Dm04411 White (Classic White) L -",
     "preco": "16,80 €",
@@ -592,71 +658,5 @@
     "link": "https://www.amazon.es/dp/B08BD4BHZ3?tag=poupamais-21",
     "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08BD4BHZ3_quadrada.jpg",
     "publicado_em": "2026-12-31T08:06:48.285291+00:00"
-  },
-  {
-    "asin": "B0CKSSP87F",
-    "titulo": "Helly Hansen Men's Crew Hooded Jacket 2.0 597 Navy M M M",
-    "preco": "107,95 €",
-    "preco_anterior": "165,00 €",
-    "desconto": 35,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0CKSSP87F?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0CKSSP87F_quadrada.jpg",
-    "publicado_em": "2026-12-30T20:11:34.389964+00:00"
-  },
-  {
-    "asin": "B0BLCMLKMW",
-    "titulo": "PUMA Caven 2.0 Sapatilhas unissexo para adulto, puma branco-puma prateado",
-    "preco": "41,38 €",
-    "preco_anterior": "64,95 €",
-    "desconto": 36,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B0BLCMLKMW?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0BLCMLKMW_quadrada.jpg",
-    "publicado_em": "2026-12-30T20:11:34.389964+00:00"
-  },
-  {
-    "asin": "B08Y5KM8X4",
-    "titulo": "Joma Fato de Trinta Crianças, Preto-verde flúor, 10 anos",
-    "preco": "30,80 €",
-    "preco_anterior": "39,99 €",
-    "desconto": 23,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B08Y5KM8X4?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B08Y5KM8X4_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
-  },
-  {
-    "asin": "B07CHTTJ8B",
-    "titulo": "Levi's T-shirt SS Original Housemark para homem, Branco, Médio",
-    "preco": "16,51 €",
-    "preco_anterior": "25,00 €",
-    "desconto": 34,
-    "categoria": "Moda",
-    "link": "https://www.amazon.es/dp/B07CHTTJ8B?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B07CHTTJ8B_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
-  },
-  {
-    "asin": "B0DCZMTJ34",
-    "titulo": "Miracase Suporte móvel carro [ventosa poderosa] suporte telemóvel carro | Sucção ultra forte, rotação de 360°, uso fácil com uma só mão, compatível com iPhone e telefone de 4-7,2\"",
-    "preco": "11,60 €",
-    "preco_anterior": "15,49 €",
-    "desconto": 25,
-    "categoria": "Eletrónica",
-    "link": "https://www.amazon.es/dp/B0DCZMTJ34?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0DCZMTJ34_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
-  },
-  {
-    "asin": "B0H294WYY1",
-    "titulo": "Philips OneBlade Original 360 lâminas, compatíveis com todas as alças OneBlade e Pro, 4 unidades (modelo QP440/60)",
-    "preco": "32,99 €",
-    "preco_anterior": "47,99 €",
-    "desconto": 31,
-    "categoria": "Beleza",
-    "link": "https://www.amazon.es/dp/B0H294WYY1?tag=poupamais-21",
-    "imagem": "https://wfhomehustle.github.io/promocoescasapt_assets/media/oferta_B0H294WYY1_quadrada.jpg",
-    "publicado_em": "2026-12-30T17:05:48.035788+00:00"
   }
 ]
